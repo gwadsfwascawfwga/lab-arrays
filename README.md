@@ -2,17 +2,18 @@
 
 ## 📁 Структура проекта
 
+```text
 lab-arrays/
-
 ├── src/
-│ ├── arrays.h
-│ ├── arrays.c
-│ └── main.c
+│   ├── arrays.h
+│   ├── arrays.c
+│   └── main.c
 ├── tests/
-│ ├── test_arrays.c
-│ └── run_tests.sh
+│   ├── test_arrays.c
+│   └── run_tests.sh
 ├── Makefile
 └── README.md
+```
 
 ## 🔧 Реализованные функции
 
